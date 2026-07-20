@@ -1,0 +1,1412 @@
+<!DOCTYPE html>
+<html lang="en"><head><script>window.__V0_SANDBOX_ID__="sb-5zgvh05rgba3";window.__V0_CHAT_ID__="uVQVlXFohWT";window.__V0_SOURCE_MAP_FRAME_ROOT__="file:///vercel/share/v0-project/.next/dev/static";;(function uf(e){let t=Symbol.for("__next_dev_bridge_runtime_observer__"),r=window[t],n=e||{},i=n.messageType||"next-dev-bridge:runtime",a=n.readyMessageType||"next-dev-bridge:runtime-ready",o=n.resetMessageType||"next-dev-bridge:runtime-reset",s=n.targetOrigin||"*",u=!1!==n.isAppDirectory,l="string"==typeof n.sourceMapEndpoint&&n.sourceMapEndpoint?n.sourceMapEndpoint:"",c="string"==typeof n.sourceMapFrameRoot&&n.sourceMapFrameRoot?n.sourceMapFrameRoot.replace(/\/+$/,""):"";if(r)return void f(a,{existing:!0,href:window.location.href,windowId:r.windowId});let d=1,p=`${Date.now()}-${Math.random().toString(36).slice(2)}`,h={errors:[]};function f(e,t){window.parent!==window&&window.parent.postMessage({type:e,...t},s)}async function m(e){let t={...e,id:d++,severity:"recoverable",at:new Date().toISOString()};h.errors=[...h.errors,t],f(i,{event:{type:"runtime:error",error:t,errors:h.errors},state:h,href:window.location.href,windowId:p}),l&&w(t).then(e=>{h.errors.some(e=>e.id===t.id)&&(t.mapped=e,h.errors=h.errors.map(e=>e.id===t.id?t:e),f(i,{event:{type:"runtime:error",error:t,errors:h.errors},state:h,href:window.location.href,windowId:p}))}).catch(()=>{})}function g(){0!==h.errors.length&&(h.errors=[],f(i,{event:{type:"runtime:cleared",errors:[]},state:h,href:window.location.href,windowId:p}))}function v(e){var t,r,n,i,a;let o,s,u,l;m((o=_((t=e).error,t.message||"Uncaught error"),s=t.filename||void 0,u=U(t.lineno),l=U(t.colno),{source:"error",name:o.name,message:o.message,stack:o.stack||(r=o.message,n=s,i=u,a=l,n&&i&&a?`${r}
+    at <anonymous> (${n}:${i}:${a})`:""),filename:s,line:u,column:l}))}function y(e){let t;m({source:"unhandledrejection",name:(t=_(e.reason,"Unhandled promise rejection")).name,message:t.message,stack:t.stack})}function b(e){let t=e.data;t&&"object"==typeof t&&t.type===o&&g()}function _(e,t){return e instanceof Error?{name:e.name||"Error",message:e.message||t,stack:e.stack||""}:e&&"object"==typeof e?{name:"string"==typeof e.name?e.name:"Error",message:"string"==typeof e.message?e.message:function(e){try{return JSON.stringify(e)}catch{return""}}(e)||t,stack:"string"==typeof e.stack?e.stack:""}:{name:"Error",message:"string"==typeof e?e:null==e?t:String(e),stack:""}}async function w(e){var t,r;let n=(t=String(e.stack).split("\n").map(j).filter(Boolean),r=e.filename,t.map(e=>({...e,file:function(e,t){var r,n;if("string"!=typeof e||0===e.length)return;let i=A(e);if(i)return O(i);if(r=e,/^[a-zA-Z][a-zA-Z\d+.-]*:/.test(r))return e;if(t&&N(t)===N(e)){let e=A(t);return e?O(e):t}let a=e.startsWith("_next/")?`/${e}`:e;return a.startsWith("/_next/")?O(a):!(n=a).includes("/")&&n.endsWith(".js")&&(n.startsWith("_")||n.includes("._.")||n.startsWith("node_modules_")||n.startsWith("turbopack-"))?O(`/_next/static/chunks/${a}`):e}(e.file,r)})));return{message:e.message,stack:e.stack,frames:n,mappedFrames:n.length>0?await x(n):[]}}async function x(e){let t=function(e){let t=[],r=new Set;for(let n of(k(t,r,e),[R,I,P])){let i=function(e,t){let r=!1,n=e.map(e=>{if("string"!=typeof e.file)return e;let n=t(e.file);return n&&n!==e.file?(r=!0,{...e,file:n}):e});return r?n:null}(e,n);i&&k(t,r,i)}return t}(e),r=null;for(let n of t){let t=await E(n);if(function(e){for(let n of e){var t,r;let e=D(t=n)&&"fulfilled"===t.status&&D(t.value)&&D(t.value.originalStackFrame)?t.value.originalStackFrame:null;if(!e||!0===e.ignored)continue;let i="string"!=typeof(r=e.file)?"":r.trim();if(!(!i||function(e){let t=C(e);return/\/(?:_next\/static|\.next\/dev\/static)\/chunks\//.test(t)||t.includes("/next/dist/compiled/")}(i)))return!0}return!1}(t.mappedFrames))return S(e,t.mappedFrames);if(r=t.mappedFrames,!t.shouldTryNextVariant)break}return r??$(e,"No stack frames to map.")}async function E(e){try{let t=function(e){try{return new URL(e,window.location.href).origin!==window.location.origin}catch{return!1}}(l),r={body:JSON.stringify({frames:e,isServer:!1,isEdgeServer:!1,isAppDirectory:u,sourceOrigin:window.location.origin}),cache:"no-store",credentials:t?"omit":"same-origin",method:"POST",mode:t?"cors":"same-origin"};t||(r.headers={"content-type":"application/json"});let n=await fetch(l,{...r});if(!n.ok||204===n.status){let t=await n.text().catch(()=>"");return{mappedFrames:$(e,t||"No original stack frame response from Next dev server."),shouldTryNextVariant:!1}}let i=await n.json();if(!Array.isArray(i))return{mappedFrames:$(e,"Invalid original stack frame response from Next dev server."),shouldTryNextVariant:!1};return{mappedFrames:S(e,i),shouldTryNextVariant:!0}}catch(t){return{mappedFrames:$(e,t instanceof Error?t.message:String(t)),shouldTryNextVariant:!1}}}function S(e,t){return e.map((e,r)=>t[r]||{status:"rejected",reason:"No original stack frame response for frame."})}function $(e,t){return e.map(()=>({status:"rejected",reason:t}))}function k(e,t,r){let n=JSON.stringify(r.map(e=>e.file));t.has(n)||(t.add(n),e.push(r))}function O(e){return c?`${c}/${e.replace(/^\/_next\/static\/?/,"")}`:e}function R(e){let t=T(e);return t?`.next/dev/static/${t.replace(/^\/_next\/static\/?/,"")}`:null}function I(e){let t=T(e);return t?t.replace(/^\/+/,""):null}function P(e){let t=T(e);if(!t)return null;try{return new URL(t,window.location.origin).href}catch{return null}}function T(e){var t,r;let n,i=C(e);if(i.startsWith("/_next/static/"))return i;let a=(r="/.next/dev/static/",-1===(n=(t=i).indexOf(r))?"":t.slice(n+r.length));return a?`/_next/static/${a}`:""}function A(e){if(e.startsWith("/_next/"))return e;if(e.startsWith("_next/"))return`/${e}`;try{let t=new URL(e);return t.pathname.startsWith("/_next/")?t.pathname:""}catch{return""}}function C(e){try{return new URL(e).pathname}catch{}return e.startsWith("/")?e:`/${e}`}function N(e){return e.split("?")[0].split(/[\\/]/).pop()||e}function D(e){return"object"==typeof e&&null!==e}function j(e){let t=e.trim();if(!t.startsWith("at "))return null;let r=t.slice(3),n="<anonymous>",i=r,a=r.indexOf("("),o=r.endsWith(")")?r.length-1:-1;-1!==a&&-1!==o&&o>a&&(n=r.slice(0,a).trim()||"<anonymous>",i=r.slice(a+1,o));let s=/^(.*):(\d+):(\d+)$/.exec(i);return s?{file:s[1],methodName:n,arguments:[],line1:Number(s[2]),column1:Number(s[3])}:null}function U(e){return"number"==typeof e&&Number.isFinite(e)&&e>0?e:void 0}window.addEventListener("error",v),window.addEventListener("unhandledrejection",y),window.addEventListener("message",b),window[t]={windowId:p,getSnapshot:()=>({errors:h.errors.slice()}),reset:g,stop:function(){window.removeEventListener("error",v),window.removeEventListener("unhandledrejection",y),window.removeEventListener("message",b),delete window[t]}},f(a,{existing:!1,href:window.location.href,windowId:p})})({"messageType":"next-dev-bridge:event","sourceMapEndpoint":"/_v0/next-dev-bridge-stack-frames","sourceMapFrameRoot":"file:///vercel/share/v0-project/.next/dev/static"});</script><script async="" src="/v0-runtime-dist.js"></script><style>nextjs-portal{display: none !important}</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nihal Sangaraju - AI Engineer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+<style>
+    @keyframes slideIn {
+        from {
+            opacity: 0;
+            transform: translateX(100px);
+        }
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+    
+    @keyframes slideOut {
+        from {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        to {
+            opacity: 0;
+            transform: translateX(100px);
+        }
+    }
+</style><style>
+    .project-card,
+    .skill-category {
+        cursor: pointer;
+    }
+</style><script src="/v0-vm-assets/freeze-dry.umd.js" async=""></script></head>
+<body style="opacity: 1; transition: opacity 0.5s;">
+    <!-- Navigation -->
+    <nav class="navbar" style="box-shadow: rgba(0, 0, 0, 0.1) 0px 2px 10px;">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="#home">NS</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" style="color: var(--secondary-color);">Home</a></li>
+                <li><a href="#about" style="color: var(--gray-600);">About</a></li>
+                <li><a href="#projects" style="color: var(--gray-600);">Projects</a></li>
+                <li><a href="#skills" style="color: var(--gray-600);">Skills</a></li>
+                <li><a href="#education" style="color: var(--gray-600);">Education</a></li>
+                <li><a href="#contact" style="color: var(--gray-600);">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" style="background-position: 0px 0px;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Nihal Sangaraju</h1>
+                <p class="subtitle">AI Engineer | Full Stack Developer</p>
+                <p class="hero-description">Building intelligent systems and scalable solutions</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="https://github.com" class="btn btn-secondary">View My Work</a>
+                </div>
+                <div class="hero-info">
+                    <div class="info-item">
+                        <span class="label">Location:</span>
+                        <span>Hyderabad, India</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Email:</span>
+                        <span><a href="mailto:sangaraju.nihal10@gmail.com">sangaraju.nihal10@gmail.com</a></span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Phone:</span>
+                        <span>+91 7671976036</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Professional Summary</h3>
+                    <p>I am an AI Engineer with a passion for developing intelligent systems and embedded solutions. With expertise in AI-powered applications, I create scalable, user-focused solutions that drive innovation. My background includes hands-on experience in building AI platforms, embedded systems, and software engineering, with a strong foundation in problem-solving and modern development practices.</p>
+                    
+                    <h3 style="margin-top: 2rem;">Key Highlights</h3>
+                    <ul class="highlights-list">
+                        <li>AI-powered and embedded systems development</li>
+                        <li>Real-time processing and intelligent automation</li>
+                        <li>Proficient in Java, C++, and full-stack development</li>
+                        <li>Experience with cloud computing and modern frameworks</li>
+                        <li>Problem-solving with Data Structures &amp; Algorithms</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <div class="project-header">
+                        <h3>Smart Course: AI-Powered Learning Platform</h3>
+                        <span class="project-location">Hyderabad, Telangana</span>
+                    </div>
+                    <p class="project-description">Developed an AI-powered learning platform that provides personalized study plans and real-time academic assistance.</p>
+                    <div class="project-features">
+                        <span class="feature">Google Gemini AI</span>
+                        <span class="feature">Firebase</span>
+                        <span class="feature">Next.js</span>
+                        <span class="feature">TypeScript</span>
+                    </div>
+                    <ul class="project-highlights">
+                        <li>Integrated Google Gemini AI, Firebase Firestore, and YouTube API</li>
+                        <li>Built scalable and responsive web application</li>
+                        <li>Enhanced self-learning through adaptive support</li>
+                    </ul>
+                </div>
+
+                <div class="project-card" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <div class="project-header">
+                        <h3>Smart Secure Printing Machine System</h3>
+                        <span class="project-location">Raspberry Pi-Based Wireless Print Server</span>
+                    </div>
+                    <p class="project-description">Developed a Raspberry Pi-based wireless printing system with authentication and multi-user support.</p>
+                    <div class="project-features">
+                        <span class="feature">Raspberry Pi</span>
+                        <span class="feature">Flask</span>
+                        <span class="feature">Python</span>
+                        <span class="feature">CUPS</span>
+                    </div>
+                    <ul class="project-highlights">
+                        <li>Implemented real-time print queue management</li>
+                        <li>Enabled seamless document printing across devices</li>
+                        <li>Designed portable and cost-effective solution</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Areas of Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">TypeScript</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>AI &amp; Machine Learning</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Artificial Intelligence</span>
+                        <span class="skill-tag">Machine Learning</span>
+                        <span class="skill-tag">Generative AI</span>
+                        <span class="skill-tag">LLMs</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>Core Computer Science</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Data Structures</span>
+                        <span class="skill-tag">Algorithms</span>
+                        <span class="skill-tag">Operating Systems</span>
+                        <span class="skill-tag">OOPS</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>Web &amp; Cloud</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Next.js</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Firebase</span>
+                        <span class="skill-tag">Cloud Computing</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>Embedded Systems</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Raspberry Pi</span>
+                        <span class="skill-tag">Embedded C</span>
+                        <span class="skill-tag">Hardware</span>
+                        <span class="skill-tag">IoT</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>Tools &amp; Technologies</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Linux</span>
+                        <span class="skill-tag">REST APIs</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-timeline">
+                <div class="education-item" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <div class="education-header">
+                        <h3>VIT - AP, Amaravati</h3>
+                        <span class="education-duration">Sept 2023 - Jun 2028</span>
+                    </div>
+                    <p class="education-degree">Integrated Master of Technology (M.Tech) in Computer Science and Engineering</p>
+                    <p class="education-cgpa">CGPA: <strong>8.30/10</strong></p>
+                    <p class="education-description">
+                        Relevant Coursework: Data Structures &amp; Algorithms, Operating Systems, Software Engineering, Discrete Mathematics, Artificial Intelligence, and Cloud Computing. Developed hands-on projects including AI-powered learning platform and Raspberry Pi-based wireless printing system.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-subtitle">I'm always interested in hearing about new projects and opportunities.</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4>Email</h4>
+                        <a href="mailto:sangaraju.nihal10@gmail.com">sangaraju.nihal10@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Phone</h4>
+                        <a href="tel:+917671976036">+91 7671976036</a>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Location</h4>
+                        <p>Hyderabad, Telangana 500092, India</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Follow Me</h4>
+                        <div class="social-links">
+                            <a href="https://github.com" class="social-link" title="GitHub">GitHub</a>
+                            <a href="https://linkedin.com" class="social-link" title="LinkedIn">LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required="">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required="">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" placeholder="Your Message" rows="5" required=""></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2024 Nihal Sangaraju. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script><button style="position: fixed; bottom: 30px; right: 30px; width: 50px; height: 50px; border: medium; border-radius: 50%; background-color: var(--secondary-color); color: white; font-size: 24px; cursor: pointer; opacity: 0; transition: 0.3s; z-index: 999; display: flex; align-items: center; justify-content: center; pointer-events: none;">↑</button>
+
+
+</body></html>
+<head><script>window.__V0_SANDBOX_ID__="sb-5zgvh05rgba3";window.__V0_CHAT_ID__="uVQVlXFohWT";window.__V0_SOURCE_MAP_FRAME_ROOT__="file:///vercel/share/v0-project/.next/dev/static";;(function uf(e){let t=Symbol.for("__next_dev_bridge_runtime_observer__"),r=window[t],n=e||{},i=n.messageType||"next-dev-bridge:runtime",a=n.readyMessageType||"next-dev-bridge:runtime-ready",o=n.resetMessageType||"next-dev-bridge:runtime-reset",s=n.targetOrigin||"*",u=!1!==n.isAppDirectory,l="string"==typeof n.sourceMapEndpoint&&n.sourceMapEndpoint?n.sourceMapEndpoint:"",c="string"==typeof n.sourceMapFrameRoot&&n.sourceMapFrameRoot?n.sourceMapFrameRoot.replace(/\/+$/,""):"";if(r)return void f(a,{existing:!0,href:window.location.href,windowId:r.windowId});let d=1,p=`${Date.now()}-${Math.random().toString(36).slice(2)}`,h={errors:[]};function f(e,t){window.parent!==window&&window.parent.postMessage({type:e,...t},s)}async function m(e){let t={...e,id:d++,severity:"recoverable",at:new Date().toISOString()};h.errors=[...h.errors,t],f(i,{event:{type:"runtime:error",error:t,errors:h.errors},state:h,href:window.location.href,windowId:p}),l&&w(t).then(e=>{h.errors.some(e=>e.id===t.id)&&(t.mapped=e,h.errors=h.errors.map(e=>e.id===t.id?t:e),f(i,{event:{type:"runtime:error",error:t,errors:h.errors},state:h,href:window.location.href,windowId:p}))}).catch(()=>{})}function g(){0!==h.errors.length&&(h.errors=[],f(i,{event:{type:"runtime:cleared",errors:[]},state:h,href:window.location.href,windowId:p}))}function v(e){var t,r,n,i,a;let o,s,u,l;m((o=_((t=e).error,t.message||"Uncaught error"),s=t.filename||void 0,u=U(t.lineno),l=U(t.colno),{source:"error",name:o.name,message:o.message,stack:o.stack||(r=o.message,n=s,i=u,a=l,n&&i&&a?`${r}
+    at <anonymous> (${n}:${i}:${a})`:""),filename:s,line:u,column:l}))}function y(e){let t;m({source:"unhandledrejection",name:(t=_(e.reason,"Unhandled promise rejection")).name,message:t.message,stack:t.stack})}function b(e){let t=e.data;t&&"object"==typeof t&&t.type===o&&g()}function _(e,t){return e instanceof Error?{name:e.name||"Error",message:e.message||t,stack:e.stack||""}:e&&"object"==typeof e?{name:"string"==typeof e.name?e.name:"Error",message:"string"==typeof e.message?e.message:function(e){try{return JSON.stringify(e)}catch{return""}}(e)||t,stack:"string"==typeof e.stack?e.stack:""}:{name:"Error",message:"string"==typeof e?e:null==e?t:String(e),stack:""}}async function w(e){var t,r;let n=(t=String(e.stack).split("\n").map(j).filter(Boolean),r=e.filename,t.map(e=>({...e,file:function(e,t){var r,n;if("string"!=typeof e||0===e.length)return;let i=A(e);if(i)return O(i);if(r=e,/^[a-zA-Z][a-zA-Z\d+.-]*:/.test(r))return e;if(t&&N(t)===N(e)){let e=A(t);return e?O(e):t}let a=e.startsWith("_next/")?`/${e}`:e;return a.startsWith("/_next/")?O(a):!(n=a).includes("/")&&n.endsWith(".js")&&(n.startsWith("_")||n.includes("._.")||n.startsWith("node_modules_")||n.startsWith("turbopack-"))?O(`/_next/static/chunks/${a}`):e}(e.file,r)})));return{message:e.message,stack:e.stack,frames:n,mappedFrames:n.length>0?await x(n):[]}}async function x(e){let t=function(e){let t=[],r=new Set;for(let n of(k(t,r,e),[R,I,P])){let i=function(e,t){let r=!1,n=e.map(e=>{if("string"!=typeof e.file)return e;let n=t(e.file);return n&&n!==e.file?(r=!0,{...e,file:n}):e});return r?n:null}(e,n);i&&k(t,r,i)}return t}(e),r=null;for(let n of t){let t=await E(n);if(function(e){for(let n of e){var t,r;let e=D(t=n)&&"fulfilled"===t.status&&D(t.value)&&D(t.value.originalStackFrame)?t.value.originalStackFrame:null;if(!e||!0===e.ignored)continue;let i="string"!=typeof(r=e.file)?"":r.trim();if(!(!i||function(e){let t=C(e);return/\/(?:_next\/static|\.next\/dev\/static)\/chunks\//.test(t)||t.includes("/next/dist/compiled/")}(i)))return!0}return!1}(t.mappedFrames))return S(e,t.mappedFrames);if(r=t.mappedFrames,!t.shouldTryNextVariant)break}return r??$(e,"No stack frames to map.")}async function E(e){try{let t=function(e){try{return new URL(e,window.location.href).origin!==window.location.origin}catch{return!1}}(l),r={body:JSON.stringify({frames:e,isServer:!1,isEdgeServer:!1,isAppDirectory:u,sourceOrigin:window.location.origin}),cache:"no-store",credentials:t?"omit":"same-origin",method:"POST",mode:t?"cors":"same-origin"};t||(r.headers={"content-type":"application/json"});let n=await fetch(l,{...r});if(!n.ok||204===n.status){let t=await n.text().catch(()=>"");return{mappedFrames:$(e,t||"No original stack frame response from Next dev server."),shouldTryNextVariant:!1}}let i=await n.json();if(!Array.isArray(i))return{mappedFrames:$(e,"Invalid original stack frame response from Next dev server."),shouldTryNextVariant:!1};return{mappedFrames:S(e,i),shouldTryNextVariant:!0}}catch(t){return{mappedFrames:$(e,t instanceof Error?t.message:String(t)),shouldTryNextVariant:!1}}}function S(e,t){return e.map((e,r)=>t[r]||{status:"rejected",reason:"No original stack frame response for frame."})}function $(e,t){return e.map(()=>({status:"rejected",reason:t}))}function k(e,t,r){let n=JSON.stringify(r.map(e=>e.file));t.has(n)||(t.add(n),e.push(r))}function O(e){return c?`${c}/${e.replace(/^\/_next\/static\/?/,"")}`:e}function R(e){let t=T(e);return t?`.next/dev/static/${t.replace(/^\/_next\/static\/?/,"")}`:null}function I(e){let t=T(e);return t?t.replace(/^\/+/,""):null}function P(e){let t=T(e);if(!t)return null;try{return new URL(t,window.location.origin).href}catch{return null}}function T(e){var t,r;let n,i=C(e);if(i.startsWith("/_next/static/"))return i;let a=(r="/.next/dev/static/",-1===(n=(t=i).indexOf(r))?"":t.slice(n+r.length));return a?`/_next/static/${a}`:""}function A(e){if(e.startsWith("/_next/"))return e;if(e.startsWith("_next/"))return`/${e}`;try{let t=new URL(e);return t.pathname.startsWith("/_next/")?t.pathname:""}catch{return""}}function C(e){try{return new URL(e).pathname}catch{}return e.startsWith("/")?e:`/${e}`}function N(e){return e.split("?")[0].split(/[\\/]/).pop()||e}function D(e){return"object"==typeof e&&null!==e}function j(e){let t=e.trim();if(!t.startsWith("at "))return null;let r=t.slice(3),n="<anonymous>",i=r,a=r.indexOf("("),o=r.endsWith(")")?r.length-1:-1;-1!==a&&-1!==o&&o>a&&(n=r.slice(0,a).trim()||"<anonymous>",i=r.slice(a+1,o));let s=/^(.*):(\d+):(\d+)$/.exec(i);return s?{file:s[1],methodName:n,arguments:[],line1:Number(s[2]),column1:Number(s[3])}:null}function U(e){return"number"==typeof e&&Number.isFinite(e)&&e>0?e:void 0}window.addEventListener("error",v),window.addEventListener("unhandledrejection",y),window.addEventListener("message",b),window[t]={windowId:p,getSnapshot:()=>({errors:h.errors.slice()}),reset:g,stop:function(){window.removeEventListener("error",v),window.removeEventListener("unhandledrejection",y),window.removeEventListener("message",b),delete window[t]}},f(a,{existing:!1,href:window.location.href,windowId:p})})({"messageType":"next-dev-bridge:event","sourceMapEndpoint":"/_v0/next-dev-bridge-stack-frames","sourceMapFrameRoot":"file:///vercel/share/v0-project/.next/dev/static"});</script><script async="" src="/v0-runtime-dist.js"></script><style>nextjs-portal{display: none !important}</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nihal Sangaraju - AI Engineer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+<style>
+    @keyframes slideIn {
+        from {
+            opacity: 0;
+            transform: translateX(100px);
+        }
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+    
+    @keyframes slideOut {
+        from {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        to {
+            opacity: 0;
+            transform: translateX(100px);
+        }
+    }
+</style><style>
+    .project-card,
+    .skill-category {
+        cursor: pointer;
+    }
+</style><script src="/v0-vm-assets/freeze-dry.umd.js" async=""></script></head>
+<body style="opacity: 1; transition: opacity 0.5s;">
+    <!-- Navigation -->
+    <nav class="navbar" style="box-shadow: rgba(0, 0, 0, 0.1) 0px 2px 10px;">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="#home">NS</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" style="color: var(--secondary-color);">Home</a></li>
+                <li><a href="#about" style="color: var(--gray-600);">About</a></li>
+                <li><a href="#projects" style="color: var(--gray-600);">Projects</a></li>
+                <li><a href="#skills" style="color: var(--gray-600);">Skills</a></li>
+                <li><a href="#education" style="color: var(--gray-600);">Education</a></li>
+                <li><a href="#contact" style="color: var(--gray-600);">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" style="background-position: 0px 0px;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Nihal Sangaraju</h1>
+                <p class="subtitle">AI Engineer | Full Stack Developer</p>
+                <p class="hero-description">Building intelligent systems and scalable solutions</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="https://github.com" class="btn btn-secondary">View My Work</a>
+                </div>
+                <div class="hero-info">
+                    <div class="info-item">
+                        <span class="label">Location:</span>
+                        <span>Hyderabad, India</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Email:</span>
+                        <span><a href="mailto:sangaraju.nihal10@gmail.com">sangaraju.nihal10@gmail.com</a></span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Phone:</span>
+                        <span>+91 7671976036</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Professional Summary</h3>
+                    <p>I am an AI Engineer with a passion for developing intelligent systems and embedded solutions. With expertise in AI-powered applications, I create scalable, user-focused solutions that drive innovation. My background includes hands-on experience in building AI platforms, embedded systems, and software engineering, with a strong foundation in problem-solving and modern development practices.</p>
+                    
+                    <h3 style="margin-top: 2rem;">Key Highlights</h3>
+                    <ul class="highlights-list">
+                        <li>AI-powered and embedded systems development</li>
+                        <li>Real-time processing and intelligent automation</li>
+                        <li>Proficient in Java, C++, and full-stack development</li>
+                        <li>Experience with cloud computing and modern frameworks</li>
+                        <li>Problem-solving with Data Structures &amp; Algorithms</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <div class="project-header">
+                        <h3>Smart Course: AI-Powered Learning Platform</h3>
+                        <span class="project-location">Hyderabad, Telangana</span>
+                    </div>
+                    <p class="project-description">Developed an AI-powered learning platform that provides personalized study plans and real-time academic assistance.</p>
+                    <div class="project-features">
+                        <span class="feature">Google Gemini AI</span>
+                        <span class="feature">Firebase</span>
+                        <span class="feature">Next.js</span>
+                        <span class="feature">TypeScript</span>
+                    </div>
+                    <ul class="project-highlights">
+                        <li>Integrated Google Gemini AI, Firebase Firestore, and YouTube API</li>
+                        <li>Built scalable and responsive web application</li>
+                        <li>Enhanced self-learning through adaptive support</li>
+                    </ul>
+                </div>
+
+                <div class="project-card" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <div class="project-header">
+                        <h3>Smart Secure Printing Machine System</h3>
+                        <span class="project-location">Raspberry Pi-Based Wireless Print Server</span>
+                    </div>
+                    <p class="project-description">Developed a Raspberry Pi-based wireless printing system with authentication and multi-user support.</p>
+                    <div class="project-features">
+                        <span class="feature">Raspberry Pi</span>
+                        <span class="feature">Flask</span>
+                        <span class="feature">Python</span>
+                        <span class="feature">CUPS</span>
+                    </div>
+                    <ul class="project-highlights">
+                        <li>Implemented real-time print queue management</li>
+                        <li>Enabled seamless document printing across devices</li>
+                        <li>Designed portable and cost-effective solution</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Areas of Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">TypeScript</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>AI &amp; Machine Learning</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Artificial Intelligence</span>
+                        <span class="skill-tag">Machine Learning</span>
+                        <span class="skill-tag">Generative AI</span>
+                        <span class="skill-tag">LLMs</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>Core Computer Science</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Data Structures</span>
+                        <span class="skill-tag">Algorithms</span>
+                        <span class="skill-tag">Operating Systems</span>
+                        <span class="skill-tag">OOPS</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>Web &amp; Cloud</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Next.js</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Firebase</span>
+                        <span class="skill-tag">Cloud Computing</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>Embedded Systems</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Raspberry Pi</span>
+                        <span class="skill-tag">Embedded C</span>
+                        <span class="skill-tag">Hardware</span>
+                        <span class="skill-tag">IoT</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>Tools &amp; Technologies</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Linux</span>
+                        <span class="skill-tag">REST APIs</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-timeline">
+                <div class="education-item" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <div class="education-header">
+                        <h3>VIT - AP, Amaravati</h3>
+                        <span class="education-duration">Sept 2023 - Jun 2028</span>
+                    </div>
+                    <p class="education-degree">Integrated Master of Technology (M.Tech) in Computer Science and Engineering</p>
+                    <p class="education-cgpa">CGPA: <strong>8.30/10</strong></p>
+                    <p class="education-description">
+                        Relevant Coursework: Data Structures &amp; Algorithms, Operating Systems, Software Engineering, Discrete Mathematics, Artificial Intelligence, and Cloud Computing. Developed hands-on projects including AI-powered learning platform and Raspberry Pi-based wireless printing system.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-subtitle">I'm always interested in hearing about new projects and opportunities.</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4>Email</h4>
+                        <a href="mailto:sangaraju.nihal10@gmail.com">sangaraju.nihal10@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Phone</h4>
+                        <a href="tel:+917671976036">+91 7671976036</a>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Location</h4>
+                        <p>Hyderabad, Telangana 500092, India</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Follow Me</h4>
+                        <div class="social-links">
+                            <a href="https://github.com" class="social-link" title="GitHub">GitHub</a>
+                            <a href="https://linkedin.com" class="social-link" title="LinkedIn">LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required="">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required="">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" placeholder="Your Message" rows="5" required=""></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2024 Nihal Sangaraju. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script><button style="position: fixed; bottom: 30px; right: 30px; width: 50px; height: 50px; border: medium; border-radius: 50%; background-color: var(--secondary-color); color: white; font-size: 24px; cursor: pointer; opacity: 0; transition: 0.3s; z-index: 999; display: flex; align-items: center; justify-content: center; pointer-events: none;">↑</button>
+
+
+</body>
+<!-- Navigation -->
+<nav class="navbar" style="box-shadow: rgba(0, 0, 0, 0.1) 0px 2px 10px;">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="#home">NS</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" style="color: var(--secondary-color);">Home</a></li>
+                <li><a href="#about" style="color: var(--gray-600);">About</a></li>
+                <li><a href="#projects" style="color: var(--gray-600);">Projects</a></li>
+                <li><a href="#skills" style="color: var(--gray-600);">Skills</a></li>
+                <li><a href="#education" style="color: var(--gray-600);">Education</a></li>
+                <li><a href="#contact" style="color: var(--gray-600);">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+<!-- Hero Section -->
+<section id="home" class="hero" style="background-position: 0px 0px;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Nihal Sangaraju</h1>
+                <p class="subtitle">AI Engineer | Full Stack Developer</p>
+                <p class="hero-description">Building intelligent systems and scalable solutions</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="https://github.com" class="btn btn-secondary">View My Work</a>
+                </div>
+                <div class="hero-info">
+                    <div class="info-item">
+                        <span class="label">Location:</span>
+                        <span>Hyderabad, India</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Email:</span>
+                        <span><a href="mailto:sangaraju.nihal10@gmail.com">sangaraju.nihal10@gmail.com</a></span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Phone:</span>
+                        <span>+91 7671976036</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- About Section -->
+<section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Professional Summary</h3>
+                    <p>I am an AI Engineer with a passion for developing intelligent systems and embedded solutions. With expertise in AI-powered applications, I create scalable, user-focused solutions that drive innovation. My background includes hands-on experience in building AI platforms, embedded systems, and software engineering, with a strong foundation in problem-solving and modern development practices.</p>
+                    
+                    <h3 style="margin-top: 2rem;">Key Highlights</h3>
+                    <ul class="highlights-list">
+                        <li>AI-powered and embedded systems development</li>
+                        <li>Real-time processing and intelligent automation</li>
+                        <li>Proficient in Java, C++, and full-stack development</li>
+                        <li>Experience with cloud computing and modern frameworks</li>
+                        <li>Problem-solving with Data Structures &amp; Algorithms</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Projects Section -->
+<section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <div class="project-header">
+                        <h3>Smart Course: AI-Powered Learning Platform</h3>
+                        <span class="project-location">Hyderabad, Telangana</span>
+                    </div>
+                    <p class="project-description">Developed an AI-powered learning platform that provides personalized study plans and real-time academic assistance.</p>
+                    <div class="project-features">
+                        <span class="feature">Google Gemini AI</span>
+                        <span class="feature">Firebase</span>
+                        <span class="feature">Next.js</span>
+                        <span class="feature">TypeScript</span>
+                    </div>
+                    <ul class="project-highlights">
+                        <li>Integrated Google Gemini AI, Firebase Firestore, and YouTube API</li>
+                        <li>Built scalable and responsive web application</li>
+                        <li>Enhanced self-learning through adaptive support</li>
+                    </ul>
+                </div>
+
+                <div class="project-card" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <div class="project-header">
+                        <h3>Smart Secure Printing Machine System</h3>
+                        <span class="project-location">Raspberry Pi-Based Wireless Print Server</span>
+                    </div>
+                    <p class="project-description">Developed a Raspberry Pi-based wireless printing system with authentication and multi-user support.</p>
+                    <div class="project-features">
+                        <span class="feature">Raspberry Pi</span>
+                        <span class="feature">Flask</span>
+                        <span class="feature">Python</span>
+                        <span class="feature">CUPS</span>
+                    </div>
+                    <ul class="project-highlights">
+                        <li>Implemented real-time print queue management</li>
+                        <li>Enabled seamless document printing across devices</li>
+                        <li>Designed portable and cost-effective solution</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Skills Section -->
+<section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Areas of Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">TypeScript</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>AI &amp; Machine Learning</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Artificial Intelligence</span>
+                        <span class="skill-tag">Machine Learning</span>
+                        <span class="skill-tag">Generative AI</span>
+                        <span class="skill-tag">LLMs</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>Core Computer Science</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Data Structures</span>
+                        <span class="skill-tag">Algorithms</span>
+                        <span class="skill-tag">Operating Systems</span>
+                        <span class="skill-tag">OOPS</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>Web &amp; Cloud</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Next.js</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Firebase</span>
+                        <span class="skill-tag">Cloud Computing</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>Embedded Systems</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Raspberry Pi</span>
+                        <span class="skill-tag">Embedded C</span>
+                        <span class="skill-tag">Hardware</span>
+                        <span class="skill-tag">IoT</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>Tools &amp; Technologies</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Linux</span>
+                        <span class="skill-tag">REST APIs</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Education Section -->
+<section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-timeline">
+                <div class="education-item" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <div class="education-header">
+                        <h3>VIT - AP, Amaravati</h3>
+                        <span class="education-duration">Sept 2023 - Jun 2028</span>
+                    </div>
+                    <p class="education-degree">Integrated Master of Technology (M.Tech) in Computer Science and Engineering</p>
+                    <p class="education-cgpa">CGPA: <strong>8.30/10</strong></p>
+                    <p class="education-description">
+                        Relevant Coursework: Data Structures &amp; Algorithms, Operating Systems, Software Engineering, Discrete Mathematics, Artificial Intelligence, and Cloud Computing. Developed hands-on projects including AI-powered learning platform and Raspberry Pi-based wireless printing system.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Contact Section -->
+<section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-subtitle">I'm always interested in hearing about new projects and opportunities.</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4>Email</h4>
+                        <a href="mailto:sangaraju.nihal10@gmail.com">sangaraju.nihal10@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Phone</h4>
+                        <a href="tel:+917671976036">+91 7671976036</a>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Location</h4>
+                        <p>Hyderabad, Telangana 500092, India</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Follow Me</h4>
+                        <div class="social-links">
+                            <a href="https://github.com" class="social-link" title="GitHub">GitHub</a>
+                            <a href="https://linkedin.com" class="social-link" title="LinkedIn">LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required="">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required="">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" placeholder="Your Message" rows="5" required=""></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+<!-- Footer -->
+<footer class="footer">
+        <div class="container">
+            <p>© 2024 Nihal Sangaraju. All rights reserved.</p>
+        </div>
+    </footer>
+<script src="script.js"></script>
+<button style="position: fixed; bottom: 30px; right: 30px; width: 50px; height: 50px; border: medium; border-radius: 50%; background-color: var(--secondary-color); color: white; font-size: 24px; cursor: pointer; opacity: 0; transition: 0.3s; z-index: 999; display: flex; align-items: center; justify-content: center; pointer-events: none;">↑</button>
+<body style="opacity: 1; transition: opacity 0.5s;">
+    <!-- Navigation -->
+    <nav class="navbar" style="box-shadow: rgba(0, 0, 0, 0.1) 0px 2px 10px;">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="#home">NS</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" style="color: var(--secondary-color);">Home</a></li>
+                <li><a href="#about" style="color: var(--gray-600);">About</a></li>
+                <li><a href="#projects" style="color: var(--gray-600);">Projects</a></li>
+                <li><a href="#skills" style="color: var(--gray-600);">Skills</a></li>
+                <li><a href="#education" style="color: var(--gray-600);">Education</a></li>
+                <li><a href="#contact" style="color: var(--gray-600);">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" style="background-position: 0px 0px;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Nihal Sangaraju</h1>
+                <p class="subtitle">AI Engineer | Full Stack Developer</p>
+                <p class="hero-description">Building intelligent systems and scalable solutions</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="https://github.com" class="btn btn-secondary">View My Work</a>
+                </div>
+                <div class="hero-info">
+                    <div class="info-item">
+                        <span class="label">Location:</span>
+                        <span>Hyderabad, India</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Email:</span>
+                        <span><a href="mailto:sangaraju.nihal10@gmail.com">sangaraju.nihal10@gmail.com</a></span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Phone:</span>
+                        <span>+91 7671976036</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Professional Summary</h3>
+                    <p>I am an AI Engineer with a passion for developing intelligent systems and embedded solutions. With expertise in AI-powered applications, I create scalable, user-focused solutions that drive innovation. My background includes hands-on experience in building AI platforms, embedded systems, and software engineering, with a strong foundation in problem-solving and modern development practices.</p>
+                    
+                    <h3 style="margin-top: 2rem;">Key Highlights</h3>
+                    <ul class="highlights-list">
+                        <li>AI-powered and embedded systems development</li>
+                        <li>Real-time processing and intelligent automation</li>
+                        <li>Proficient in Java, C++, and full-stack development</li>
+                        <li>Experience with cloud computing and modern frameworks</li>
+                        <li>Problem-solving with Data Structures &amp; Algorithms</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <div class="project-header">
+                        <h3>Smart Course: AI-Powered Learning Platform</h3>
+                        <span class="project-location">Hyderabad, Telangana</span>
+                    </div>
+                    <p class="project-description">Developed an AI-powered learning platform that provides personalized study plans and real-time academic assistance.</p>
+                    <div class="project-features">
+                        <span class="feature">Google Gemini AI</span>
+                        <span class="feature">Firebase</span>
+                        <span class="feature">Next.js</span>
+                        <span class="feature">TypeScript</span>
+                    </div>
+                    <ul class="project-highlights">
+                        <li>Integrated Google Gemini AI, Firebase Firestore, and YouTube API</li>
+                        <li>Built scalable and responsive web application</li>
+                        <li>Enhanced self-learning through adaptive support</li>
+                    </ul>
+                </div>
+
+                <div class="project-card" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <div class="project-header">
+                        <h3>Smart Secure Printing Machine System</h3>
+                        <span class="project-location">Raspberry Pi-Based Wireless Print Server</span>
+                    </div>
+                    <p class="project-description">Developed a Raspberry Pi-based wireless printing system with authentication and multi-user support.</p>
+                    <div class="project-features">
+                        <span class="feature">Raspberry Pi</span>
+                        <span class="feature">Flask</span>
+                        <span class="feature">Python</span>
+                        <span class="feature">CUPS</span>
+                    </div>
+                    <ul class="project-highlights">
+                        <li>Implemented real-time print queue management</li>
+                        <li>Enabled seamless document printing across devices</li>
+                        <li>Designed portable and cost-effective solution</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Areas of Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">TypeScript</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>AI &amp; Machine Learning</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Artificial Intelligence</span>
+                        <span class="skill-tag">Machine Learning</span>
+                        <span class="skill-tag">Generative AI</span>
+                        <span class="skill-tag">LLMs</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>Core Computer Science</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Data Structures</span>
+                        <span class="skill-tag">Algorithms</span>
+                        <span class="skill-tag">Operating Systems</span>
+                        <span class="skill-tag">OOPS</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>Web &amp; Cloud</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Next.js</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Firebase</span>
+                        <span class="skill-tag">Cloud Computing</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>Embedded Systems</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Raspberry Pi</span>
+                        <span class="skill-tag">Embedded C</span>
+                        <span class="skill-tag">Hardware</span>
+                        <span class="skill-tag">IoT</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>Tools &amp; Technologies</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Linux</span>
+                        <span class="skill-tag">REST APIs</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-timeline">
+                <div class="education-item" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <div class="education-header">
+                        <h3>VIT - AP, Amaravati</h3>
+                        <span class="education-duration">Sept 2023 - Jun 2028</span>
+                    </div>
+                    <p class="education-degree">Integrated Master of Technology (M.Tech) in Computer Science and Engineering</p>
+                    <p class="education-cgpa">CGPA: <strong>8.30/10</strong></p>
+                    <p class="education-description">
+                        Relevant Coursework: Data Structures &amp; Algorithms, Operating Systems, Software Engineering, Discrete Mathematics, Artificial Intelligence, and Cloud Computing. Developed hands-on projects including AI-powered learning platform and Raspberry Pi-based wireless printing system.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-subtitle">I'm always interested in hearing about new projects and opportunities.</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4>Email</h4>
+                        <a href="mailto:sangaraju.nihal10@gmail.com">sangaraju.nihal10@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Phone</h4>
+                        <a href="tel:+917671976036">+91 7671976036</a>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Location</h4>
+                        <p>Hyderabad, Telangana 500092, India</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Follow Me</h4>
+                        <div class="social-links">
+                            <a href="https://github.com" class="social-link" title="GitHub">GitHub</a>
+                            <a href="https://linkedin.com" class="social-link" title="LinkedIn">LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required="">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required="">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" placeholder="Your Message" rows="5" required=""></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2024 Nihal Sangaraju. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script><button style="position: fixed; bottom: 30px; right: 30px; width: 50px; height: 50px; border: medium; border-radius: 50%; background-color: var(--secondary-color); color: white; font-size: 24px; cursor: pointer; opacity: 0; transition: 0.3s; z-index: 999; display: flex; align-items: center; justify-content: center; pointer-events: none;">↑</button>
+
+
+</body>
+<html lang="en"><head><script>window.__V0_SANDBOX_ID__="sb-5zgvh05rgba3";window.__V0_CHAT_ID__="uVQVlXFohWT";window.__V0_SOURCE_MAP_FRAME_ROOT__="file:///vercel/share/v0-project/.next/dev/static";;(function uf(e){let t=Symbol.for("__next_dev_bridge_runtime_observer__"),r=window[t],n=e||{},i=n.messageType||"next-dev-bridge:runtime",a=n.readyMessageType||"next-dev-bridge:runtime-ready",o=n.resetMessageType||"next-dev-bridge:runtime-reset",s=n.targetOrigin||"*",u=!1!==n.isAppDirectory,l="string"==typeof n.sourceMapEndpoint&&n.sourceMapEndpoint?n.sourceMapEndpoint:"",c="string"==typeof n.sourceMapFrameRoot&&n.sourceMapFrameRoot?n.sourceMapFrameRoot.replace(/\/+$/,""):"";if(r)return void f(a,{existing:!0,href:window.location.href,windowId:r.windowId});let d=1,p=`${Date.now()}-${Math.random().toString(36).slice(2)}`,h={errors:[]};function f(e,t){window.parent!==window&&window.parent.postMessage({type:e,...t},s)}async function m(e){let t={...e,id:d++,severity:"recoverable",at:new Date().toISOString()};h.errors=[...h.errors,t],f(i,{event:{type:"runtime:error",error:t,errors:h.errors},state:h,href:window.location.href,windowId:p}),l&&w(t).then(e=>{h.errors.some(e=>e.id===t.id)&&(t.mapped=e,h.errors=h.errors.map(e=>e.id===t.id?t:e),f(i,{event:{type:"runtime:error",error:t,errors:h.errors},state:h,href:window.location.href,windowId:p}))}).catch(()=>{})}function g(){0!==h.errors.length&&(h.errors=[],f(i,{event:{type:"runtime:cleared",errors:[]},state:h,href:window.location.href,windowId:p}))}function v(e){var t,r,n,i,a;let o,s,u,l;m((o=_((t=e).error,t.message||"Uncaught error"),s=t.filename||void 0,u=U(t.lineno),l=U(t.colno),{source:"error",name:o.name,message:o.message,stack:o.stack||(r=o.message,n=s,i=u,a=l,n&&i&&a?`${r}
+    at <anonymous> (${n}:${i}:${a})`:""),filename:s,line:u,column:l}))}function y(e){let t;m({source:"unhandledrejection",name:(t=_(e.reason,"Unhandled promise rejection")).name,message:t.message,stack:t.stack})}function b(e){let t=e.data;t&&"object"==typeof t&&t.type===o&&g()}function _(e,t){return e instanceof Error?{name:e.name||"Error",message:e.message||t,stack:e.stack||""}:e&&"object"==typeof e?{name:"string"==typeof e.name?e.name:"Error",message:"string"==typeof e.message?e.message:function(e){try{return JSON.stringify(e)}catch{return""}}(e)||t,stack:"string"==typeof e.stack?e.stack:""}:{name:"Error",message:"string"==typeof e?e:null==e?t:String(e),stack:""}}async function w(e){var t,r;let n=(t=String(e.stack).split("\n").map(j).filter(Boolean),r=e.filename,t.map(e=>({...e,file:function(e,t){var r,n;if("string"!=typeof e||0===e.length)return;let i=A(e);if(i)return O(i);if(r=e,/^[a-zA-Z][a-zA-Z\d+.-]*:/.test(r))return e;if(t&&N(t)===N(e)){let e=A(t);return e?O(e):t}let a=e.startsWith("_next/")?`/${e}`:e;return a.startsWith("/_next/")?O(a):!(n=a).includes("/")&&n.endsWith(".js")&&(n.startsWith("_")||n.includes("._.")||n.startsWith("node_modules_")||n.startsWith("turbopack-"))?O(`/_next/static/chunks/${a}`):e}(e.file,r)})));return{message:e.message,stack:e.stack,frames:n,mappedFrames:n.length>0?await x(n):[]}}async function x(e){let t=function(e){let t=[],r=new Set;for(let n of(k(t,r,e),[R,I,P])){let i=function(e,t){let r=!1,n=e.map(e=>{if("string"!=typeof e.file)return e;let n=t(e.file);return n&&n!==e.file?(r=!0,{...e,file:n}):e});return r?n:null}(e,n);i&&k(t,r,i)}return t}(e),r=null;for(let n of t){let t=await E(n);if(function(e){for(let n of e){var t,r;let e=D(t=n)&&"fulfilled"===t.status&&D(t.value)&&D(t.value.originalStackFrame)?t.value.originalStackFrame:null;if(!e||!0===e.ignored)continue;let i="string"!=typeof(r=e.file)?"":r.trim();if(!(!i||function(e){let t=C(e);return/\/(?:_next\/static|\.next\/dev\/static)\/chunks\//.test(t)||t.includes("/next/dist/compiled/")}(i)))return!0}return!1}(t.mappedFrames))return S(e,t.mappedFrames);if(r=t.mappedFrames,!t.shouldTryNextVariant)break}return r??$(e,"No stack frames to map.")}async function E(e){try{let t=function(e){try{return new URL(e,window.location.href).origin!==window.location.origin}catch{return!1}}(l),r={body:JSON.stringify({frames:e,isServer:!1,isEdgeServer:!1,isAppDirectory:u,sourceOrigin:window.location.origin}),cache:"no-store",credentials:t?"omit":"same-origin",method:"POST",mode:t?"cors":"same-origin"};t||(r.headers={"content-type":"application/json"});let n=await fetch(l,{...r});if(!n.ok||204===n.status){let t=await n.text().catch(()=>"");return{mappedFrames:$(e,t||"No original stack frame response from Next dev server."),shouldTryNextVariant:!1}}let i=await n.json();if(!Array.isArray(i))return{mappedFrames:$(e,"Invalid original stack frame response from Next dev server."),shouldTryNextVariant:!1};return{mappedFrames:S(e,i),shouldTryNextVariant:!0}}catch(t){return{mappedFrames:$(e,t instanceof Error?t.message:String(t)),shouldTryNextVariant:!1}}}function S(e,t){return e.map((e,r)=>t[r]||{status:"rejected",reason:"No original stack frame response for frame."})}function $(e,t){return e.map(()=>({status:"rejected",reason:t}))}function k(e,t,r){let n=JSON.stringify(r.map(e=>e.file));t.has(n)||(t.add(n),e.push(r))}function O(e){return c?`${c}/${e.replace(/^\/_next\/static\/?/,"")}`:e}function R(e){let t=T(e);return t?`.next/dev/static/${t.replace(/^\/_next\/static\/?/,"")}`:null}function I(e){let t=T(e);return t?t.replace(/^\/+/,""):null}function P(e){let t=T(e);if(!t)return null;try{return new URL(t,window.location.origin).href}catch{return null}}function T(e){var t,r;let n,i=C(e);if(i.startsWith("/_next/static/"))return i;let a=(r="/.next/dev/static/",-1===(n=(t=i).indexOf(r))?"":t.slice(n+r.length));return a?`/_next/static/${a}`:""}function A(e){if(e.startsWith("/_next/"))return e;if(e.startsWith("_next/"))return`/${e}`;try{let t=new URL(e);return t.pathname.startsWith("/_next/")?t.pathname:""}catch{return""}}function C(e){try{return new URL(e).pathname}catch{}return e.startsWith("/")?e:`/${e}`}function N(e){return e.split("?")[0].split(/[\\/]/).pop()||e}function D(e){return"object"==typeof e&&null!==e}function j(e){let t=e.trim();if(!t.startsWith("at "))return null;let r=t.slice(3),n="<anonymous>",i=r,a=r.indexOf("("),o=r.endsWith(")")?r.length-1:-1;-1!==a&&-1!==o&&o>a&&(n=r.slice(0,a).trim()||"<anonymous>",i=r.slice(a+1,o));let s=/^(.*):(\d+):(\d+)$/.exec(i);return s?{file:s[1],methodName:n,arguments:[],line1:Number(s[2]),column1:Number(s[3])}:null}function U(e){return"number"==typeof e&&Number.isFinite(e)&&e>0?e:void 0}window.addEventListener("error",v),window.addEventListener("unhandledrejection",y),window.addEventListener("message",b),window[t]={windowId:p,getSnapshot:()=>({errors:h.errors.slice()}),reset:g,stop:function(){window.removeEventListener("error",v),window.removeEventListener("unhandledrejection",y),window.removeEventListener("message",b),delete window[t]}},f(a,{existing:!1,href:window.location.href,windowId:p})})({"messageType":"next-dev-bridge:event","sourceMapEndpoint":"/_v0/next-dev-bridge-stack-frames","sourceMapFrameRoot":"file:///vercel/share/v0-project/.next/dev/static"});</script><script async="" src="/v0-runtime-dist.js"></script><style>nextjs-portal{display: none !important}</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nihal Sangaraju - AI Engineer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+<style>
+    @keyframes slideIn {
+        from {
+            opacity: 0;
+            transform: translateX(100px);
+        }
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+    
+    @keyframes slideOut {
+        from {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        to {
+            opacity: 0;
+            transform: translateX(100px);
+        }
+    }
+</style><style>
+    .project-card,
+    .skill-category {
+        cursor: pointer;
+    }
+</style><script src="/v0-vm-assets/freeze-dry.umd.js" async=""></script></head>
+<body style="opacity: 1; transition: opacity 0.5s;">
+    <!-- Navigation -->
+    <nav class="navbar" style="box-shadow: rgba(0, 0, 0, 0.1) 0px 2px 10px;">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="#home">NS</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" style="color: var(--secondary-color);">Home</a></li>
+                <li><a href="#about" style="color: var(--gray-600);">About</a></li>
+                <li><a href="#projects" style="color: var(--gray-600);">Projects</a></li>
+                <li><a href="#skills" style="color: var(--gray-600);">Skills</a></li>
+                <li><a href="#education" style="color: var(--gray-600);">Education</a></li>
+                <li><a href="#contact" style="color: var(--gray-600);">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" style="background-position: 0px 0px;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Nihal Sangaraju</h1>
+                <p class="subtitle">AI Engineer | Full Stack Developer</p>
+                <p class="hero-description">Building intelligent systems and scalable solutions</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="https://github.com" class="btn btn-secondary">View My Work</a>
+                </div>
+                <div class="hero-info">
+                    <div class="info-item">
+                        <span class="label">Location:</span>
+                        <span>Hyderabad, India</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Email:</span>
+                        <span><a href="mailto:sangaraju.nihal10@gmail.com">sangaraju.nihal10@gmail.com</a></span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Phone:</span>
+                        <span>+91 7671976036</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Professional Summary</h3>
+                    <p>I am an AI Engineer with a passion for developing intelligent systems and embedded solutions. With expertise in AI-powered applications, I create scalable, user-focused solutions that drive innovation. My background includes hands-on experience in building AI platforms, embedded systems, and software engineering, with a strong foundation in problem-solving and modern development practices.</p>
+                    
+                    <h3 style="margin-top: 2rem;">Key Highlights</h3>
+                    <ul class="highlights-list">
+                        <li>AI-powered and embedded systems development</li>
+                        <li>Real-time processing and intelligent automation</li>
+                        <li>Proficient in Java, C++, and full-stack development</li>
+                        <li>Experience with cloud computing and modern frameworks</li>
+                        <li>Problem-solving with Data Structures &amp; Algorithms</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <div class="project-header">
+                        <h3>Smart Course: AI-Powered Learning Platform</h3>
+                        <span class="project-location">Hyderabad, Telangana</span>
+                    </div>
+                    <p class="project-description">Developed an AI-powered learning platform that provides personalized study plans and real-time academic assistance.</p>
+                    <div class="project-features">
+                        <span class="feature">Google Gemini AI</span>
+                        <span class="feature">Firebase</span>
+                        <span class="feature">Next.js</span>
+                        <span class="feature">TypeScript</span>
+                    </div>
+                    <ul class="project-highlights">
+                        <li>Integrated Google Gemini AI, Firebase Firestore, and YouTube API</li>
+                        <li>Built scalable and responsive web application</li>
+                        <li>Enhanced self-learning through adaptive support</li>
+                    </ul>
+                </div>
+
+                <div class="project-card" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <div class="project-header">
+                        <h3>Smart Secure Printing Machine System</h3>
+                        <span class="project-location">Raspberry Pi-Based Wireless Print Server</span>
+                    </div>
+                    <p class="project-description">Developed a Raspberry Pi-based wireless printing system with authentication and multi-user support.</p>
+                    <div class="project-features">
+                        <span class="feature">Raspberry Pi</span>
+                        <span class="feature">Flask</span>
+                        <span class="feature">Python</span>
+                        <span class="feature">CUPS</span>
+                    </div>
+                    <ul class="project-highlights">
+                        <li>Implemented real-time print queue management</li>
+                        <li>Enabled seamless document printing across devices</li>
+                        <li>Designed portable and cost-effective solution</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Areas of Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">TypeScript</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>AI &amp; Machine Learning</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Artificial Intelligence</span>
+                        <span class="skill-tag">Machine Learning</span>
+                        <span class="skill-tag">Generative AI</span>
+                        <span class="skill-tag">LLMs</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>Core Computer Science</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Data Structures</span>
+                        <span class="skill-tag">Algorithms</span>
+                        <span class="skill-tag">Operating Systems</span>
+                        <span class="skill-tag">OOPS</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>Web &amp; Cloud</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Next.js</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Firebase</span>
+                        <span class="skill-tag">Cloud Computing</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>Embedded Systems</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Raspberry Pi</span>
+                        <span class="skill-tag">Embedded C</span>
+                        <span class="skill-tag">Hardware</span>
+                        <span class="skill-tag">IoT</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <h3>Tools &amp; Technologies</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Linux</span>
+                        <span class="skill-tag">REST APIs</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-timeline">
+                <div class="education-item" style="opacity: 0; animation: 0.6s forwards slideInUp;">
+                    <div class="education-header">
+                        <h3>VIT - AP, Amaravati</h3>
+                        <span class="education-duration">Sept 2023 - Jun 2028</span>
+                    </div>
+                    <p class="education-degree">Integrated Master of Technology (M.Tech) in Computer Science and Engineering</p>
+                    <p class="education-cgpa">CGPA: <strong>8.30/10</strong></p>
+                    <p class="education-description">
+                        Relevant Coursework: Data Structures &amp; Algorithms, Operating Systems, Software Engineering, Discrete Mathematics, Artificial Intelligence, and Cloud Computing. Developed hands-on projects including AI-powered learning platform and Raspberry Pi-based wireless printing system.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-subtitle">I'm always interested in hearing about new projects and opportunities.</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4>Email</h4>
+                        <a href="mailto:sangaraju.nihal10@gmail.com">sangaraju.nihal10@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Phone</h4>
+                        <a href="tel:+917671976036">+91 7671976036</a>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Location</h4>
+                        <p>Hyderabad, Telangana 500092, India</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Follow Me</h4>
+                        <div class="social-links">
+                            <a href="https://github.com" class="social-link" title="GitHub">GitHub</a>
+                            <a href="https://linkedin.com" class="social-link" title="LinkedIn">LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required="">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required="">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" placeholder="Your Message" rows="5" required=""></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2024 Nihal Sangaraju. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script><button style="position: fixed; bottom: 30px; right: 30px; width: 50px; height: 50px; border: medium; border-radius: 50%; background-color: var(--secondary-color); color: white; font-size: 24px; cursor: pointer; opacity: 0; transition: 0.3s; z-index: 999; display: flex; align-items: center; justify-content: center; pointer-events: none;">↑</button>
+
+
+</body></html>
